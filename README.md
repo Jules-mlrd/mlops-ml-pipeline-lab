@@ -1,3 +1,13 @@
+> **My solution to the MLOps practical exam** of the ESME course (forked from
+> [TouyeAchille/mlops-ml-pipeline-lab](https://github.com/TouyeAchille/mlops-ml-pipeline-lab), December 2025).
+> I completed the house-price prediction pipeline: data preprocessing, train/test splits, model training with
+> scikit-learn (saved with joblib), the notebook, and a `Makefile` whose `pipeline` target chains the environment
+> update, cleaning, splitting and training steps.
+>
+> The original exam instructions follow.
+
+---
+
 # mlops-ml-pipeline-lab
 
 
